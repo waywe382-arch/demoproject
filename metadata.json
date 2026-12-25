@@ -1,0 +1,5 @@
+{
+  "name": "LeadForge — Business Data Scraping Platform",
+  "description": "Search any business category in any city, run the Python crawler on GitHub Actions, monitor jobs, and export collected businesses as JSON, CSV, or Excel.",
+  "requestFramePermissions": []
+}
