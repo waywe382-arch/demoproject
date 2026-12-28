@@ -8,8 +8,6 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v6
-      - name: Build
-        run: npm ci && npm run build
       - name: Deploy Worker
         uses: cloudflare/wrangler-action@v4
         with:
